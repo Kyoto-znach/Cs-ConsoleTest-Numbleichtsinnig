@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TestClassStryctOOP/1.0.0": {
+        "runtime": {
+          "TestClassStryctOOP.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TestClassStryctOOP/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

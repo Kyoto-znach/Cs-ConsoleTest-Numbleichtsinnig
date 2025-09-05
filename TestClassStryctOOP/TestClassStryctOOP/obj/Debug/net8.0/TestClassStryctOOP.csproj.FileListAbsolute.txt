@@ -1,0 +1,14 @@
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\bin\Debug\net8.0\TestClassStryctOOP.exe
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\bin\Debug\net8.0\TestClassStryctOOP.deps.json
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\bin\Debug\net8.0\TestClassStryctOOP.runtimeconfig.json
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\bin\Debug\net8.0\TestClassStryctOOP.dll
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\bin\Debug\net8.0\TestClassStryctOOP.pdb
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\obj\Debug\net8.0\TestClassStryctOOP.GeneratedMSBuildEditorConfig.editorconfig
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\obj\Debug\net8.0\TestClassStryctOOP.AssemblyInfoInputs.cache
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\obj\Debug\net8.0\TestClassStryctOOP.AssemblyInfo.cs
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\obj\Debug\net8.0\TestClassStryctOOP.csproj.CoreCompileInputs.cache
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\obj\Debug\net8.0\TestClassStryctOOP.dll
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\obj\Debug\net8.0\refint\TestClassStryctOOP.dll
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\obj\Debug\net8.0\TestClassStryctOOP.pdb
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\obj\Debug\net8.0\TestClassStryctOOP.genruntimeconfig.cache
+E:\Documents\DOWNLOADS\TEST CPP\TestClassStryctOOP\TestClassStryctOOP\obj\Debug\net8.0\ref\TestClassStryctOOP.dll
